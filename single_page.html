@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Zain Ul Abedin - Portfolio</title>
+    <link rel="stylesheet" href="single_page.css"/>
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <div id="home">
+      <div class="profile_name">
+        Zain Ul Abedin
+        <div class="contact_info">
+          <img src="https://img.icons8.com/ios-filled/24/000000/circled-envelope.png" alt="Email Icon"/>
+          zainulabedin@example.com
+        </div>
+        <div style="clear:both;"></div>
+        <div class="contact_info">
+          <img src="https://img.icons8.com/ios-filled/24/000000/phone.png" alt="Phone Icon"/>
+          +92 345 6764598
+        </div>
+      </div>
+
+      <div class="topdiv">
+        <a class="topmenu" href="#about-me">About Me</a>
+        <a class="topmenu" href="#skills">Skills</a>
+        <a class="topmenu" href="#projects">Projects</a>
+        <a class="topmenu" href="#recommendations">Recommendations</a>
+        <a class="topmenu" href="#contact">Contact</a>
+      </div>
+    </div>    
+
+    <!-- About Me -->
+    <section id="about-me" class="container">
+      <div>
+        <img src="https://camo.githubusercontent.com/0a1d14d549f5299593a77b8bb6789621867d8232391507489fb431962739e966/68747470733a2f2f696d672e6672656570696b2e636f6d2f7072656d69756d2d766563746f722f70726f6772616d6d65722d636172746f6f6e2d6368617261637465722d636f64696e672d69636f6e2d766563746f725f313038303438302d35303031362e6a7067" class="profile_image" alt="Boy Developer Animation" class="profile_image" alt="Profile Animation"/>
+      </div>
+
+      <div>
+        <h1>
+          Hi, I'm Zain Ul Abedin! 
+          <img src="https://img.icons8.com/emoji/48/000000/waving-hand-emoji.png" width="40px" alt="Waving Hand"/>
+        </h1>
+        <p>
+          I am a passionate Web Developer with experience in building secure, scalable, and responsive web applications. 
+          I have worked with modern web technologies like HTML, CSS, JavaScript, Node.js, and React. 
+          I am also exploring Web Penetration Testing to make applications more secure.
+        </p>
+      </div>
+    </section>
+              
+    <!-- Skills -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <div style="clear:both;"></div>
+
+      <div class="all_skills">
+        <div class="skill">
+          <img src="https://img.icons8.com/color/96/000000/html-5.png" alt="HTML Logo"/>
+          <h6>HTML</h6>
+          <p>2 years experience</p>
+        </div>  
+
+        <div class="skill">
+          <img src="https://img.icons8.com/color/96/000000/javascript.png" alt="JavaScript Logo"/>
+          <h6>JavaScript</h6>
+          <p>3 years experience</p>
+        </div>  
+
+        <div class="skill">
+          <img src="https://img.icons8.com/color/96/000000/css3.png" alt="CSS Logo"/>
+          <h6>CSS</h6>
+          <p>2 years experience</p>
+        </div>  
+
+        <div class="skill">
+          <img src="https://img.icons8.com/color/96/000000/react-native.png" alt="React Logo"/>
+          <h6>React</h6>
+          <p>1 year experience</p>
+        </div>  
+
+      </div>
+    </section>
+          
+    <!-- Projects -->
+    <section class="projects" id="projects">
+      <h2>Projects</h2>
+      <div style="clear:both;"></div>
+
+      <div id="projects-container" class="projects-container">
+        <div class="project-card">
+          <h3>Food Delivery Website</h3>
+          <ul>
+            <li>Developed a food delivery website using HTML and CSS, featuring menu browsing, order placement, and delivery information pages.</li>
+          </ul>
+        </div>
+        <hr>
+        <div class="project-card">
+          <h3>Portfolio Website</h3>
+          <ul>
+            <li>Built a modern and interactive portfolio website using React, showcasing personal projects, skills, and achievements with smooth navigation and responsive design.</li>
+          </ul>
+        </div>
+        <hr>
+        <div class="project-card">
+          <h3>Social Media Product Sales Analysis</h3>
+          <ul>
+            <li>Created a database system for analyzing social media product sales, implementing queries to track trends, performance metrics, and generate reports for business insights.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <div style="clear:both;"></div>
+
+    <!-- Recommendations -->
+    <section id="recommendations">
+      <h2>Recommendations</h2>
+      <div style="clear:both;"></div>
+      <div class="all_recommendations" id="all_recommendations">
+        <div class="recommendation">
+          <span>&#8220;</span>
+          Zain is a quick learner and quickly grasps key concepts of Web development. 
+          He has a great attitude & is an excellent team player. 
+          He asks the right questions and has the potential to lead teams.
+          <span>&#8221;</span>
+        </div>
+        <div class="recommendation">
+          <span>&#8220;</span>
+          Working with Zain has been an awesome experience. 
+          He is highly knowledgeable and always ensures quality in his work. 
+          I’d definitely want to collaborate with him again.
+          <span>&#8221;</span>
+        </div>
+        <div class="recommendation">
+          <span>&#8220;</span>
+          I worked with Zain on a web project. 
+          He is dedicated, skilled, and has in-depth knowledge of his domain. 
+          He will be a valuable asset to any organization!
+          <span>&#8221;</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Recommendation Form -->
+    <section id="contact">
+      <div class="flex_center">
+        <fieldset>
+          <legend class="introduction">Leave a Recommendation</legend>          
+          <input type="text" placeholder="Name (Optional)"> <br/>
+          <textarea id="new_recommendation" cols="50" rows="6" placeholder="Message"></textarea>
+          <div class="flex_center">
+            <button id="recommend_btn" onclick="addRecommendation()">Submit</button>
+          </div>
+        </fieldset>
+      </div>
+    </section>
+
+    <!-- Back to Top Button -->
+    <div class="iconbutton">
+      <a href="#home">
+        <img src="https://img.icons8.com/ios-filled/50/000000/collapse-arrow.png" alt="Back to Top"/>
+      </a>
+    </div>
+
+    <!-- Popup -->
+    <div class="popup" id="popup" class="flex_center">
+      <img src="html_finalprojimages/checkmark--outline.svg" alt="Success Checkmark"/>
+      <h3>Thank you for your recommendation!</h3>
+      <button onclick="showPopup(false)">Ok</button>
+    </div>
+    <script src="single_page.js"></script>
+  </body>
+</html>
